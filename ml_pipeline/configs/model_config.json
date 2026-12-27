@@ -1,0 +1,26 @@
+{
+  "pipelineName": "LBRCE-MultiFace-FaceNet128D-Pipeline",
+  "modelVersion": "1.0.0-facenet128-ssd",
+  "trainedFromScratch": false,
+  "fineTunedClassifier": false,
+  "mode": "Pretrained Metric Embedding + L2 Gallery Enrollment + Calibrated Cosine Threshold",
+  "whyNotTrainedFromScratch": "Dataset has 40 identities with 1 image per identity (N=40 total). Training deep CNNs or a multi-class classifier on 1 sample/class causes severe overfitting and cannot generalize across sessions. Pretrained ResNet-34 FaceNet embeddings with L2 cosine matching is the theoretically sound paradigm.",
+  "components": {
+    "faceDetectorPrimary": "SSD MobileNetV1 (pretrained WIDER FACE weights)",
+    "faceDetectorFallback": "TinyFaceDetector (inputSize=416)",
+    "landmarkAligner": "FaceLandmark68Net (68-point 2D facial landmarks)",
+    "embeddingExtractor": "FaceRecognitionNet (ResNet-34 dlib/FaceNet 128-D metric space)",
+    "embeddingDimension": 128,
+    "embeddingNormalization": "L2 unit sphere normalization (v / ||v||_2)",
+    "similarityMetric": "Cosine Similarity (dot product of L2-normalized vectors)",
+    "calibratedCosineThreshold": 0.96,
+    "equivalentEuclideanThreshold": 0.2828
+  },
+  "randomSeed": 20261025,
+  "runtimeDependencies": {
+    "nodeVersion": "v22.23.3",
+    "tfjsBackend": "wasm",
+    "tfjsVersion": "4.22.0",
+    "faceApiPackage": "@vladmandic/face-api ^1.7.15"
+  }
+}

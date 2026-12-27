@@ -1,0 +1,79 @@
+{
+  "selectedCosineThreshold": 0.96,
+  "equivalentEuclideanDistance": 0.2828,
+  "calibrationSplit": {
+    "enrolledGalleryIdentities": 28,
+    "validationUnseenIdentities": 6,
+    "validationImpostorPairsCount": 561,
+    "maxValidationImpostorSimilarity": 0.9562,
+    "safetyMarginAdded": 0.0038
+  },
+  "thresholdSweepAll780RealImpostorPairs": [
+    {
+      "threshold": 0.84,
+      "impostorFARPercent": 100,
+      "falseAcceptCount": 780,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.855,
+      "impostorFARPercent": 99.74,
+      "falseAcceptCount": 778,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.87,
+      "impostorFARPercent": 98.21,
+      "falseAcceptCount": 766,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.885,
+      "impostorFARPercent": 92.31,
+      "falseAcceptCount": 720,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.9,
+      "impostorFARPercent": 79.49,
+      "falseAcceptCount": 620,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.915,
+      "impostorFARPercent": 54.62,
+      "falseAcceptCount": 426,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.93,
+      "impostorFARPercent": 24.36,
+      "falseAcceptCount": 190,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.945,
+      "impostorFARPercent": 4.1,
+      "falseAcceptCount": 32,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.96,
+      "impostorFARPercent": 0.13,
+      "falseAcceptCount": 1,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.975,
+      "impostorFARPercent": 0,
+      "falseAcceptCount": 0,
+      "totalImpostorPairs": 780
+    },
+    {
+      "threshold": 0.99,
+      "impostorFARPercent": 0,
+      "falseAcceptCount": 0,
+      "totalImpostorPairs": 780
+    }
+  ]
+}

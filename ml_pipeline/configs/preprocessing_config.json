@@ -1,0 +1,20 @@
+{
+  "inputFormats": [
+    "image/jpeg",
+    "image/png"
+  ],
+  "minDetectionConfidence": 0.45,
+  "alignmentMethod": "68-landmark inter-ocular horizontal roll correction",
+  "cropMarginRatio": 0.18,
+  "alignedCropSize": [
+    160,
+    160
+  ],
+  "pixelNormalization": "(pixel - 127.5) / 128.0",
+  "blurLaplacianThreshold": 35,
+  "luminanceBounds": [
+    40,
+    235
+  ],
+  "minFaceBoxPx": 50
+}

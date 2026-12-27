@@ -1,0 +1,285 @@
+{
+  "evaluatedAt": "2026-10-26T06:19:12.394Z",
+  "randomSeed": 20261025,
+  "datasetSplitSummary": {
+    "totalValidIdentities": 40,
+    "enrolledGalleryCount": 28,
+    "validationUnseenUnknownCount": 6,
+    "heldOutTestUnseenUnknownCount": 6,
+    "genuineCrossSessionTestPairsCount": 0,
+    "genuineCrossSessionLimitation": "0 real cross-session genuine test pairs exist because every identity in the OneDrive dataset has exactly 1 photograph. Genuine cross-session Identification Accuracy, Recall, F1, and FRR cannot be measured honestly without >= 2 separate photos per student."
+  },
+  "measuredMetricsRealDataset": {
+    "faceDetectionRateRawDataset": {
+      "detected": 40,
+      "total": 40,
+      "ratePercent": 100
+    },
+    "impostorDistributionAllRealPairs": {
+      "totalPairs": 780,
+      "minCosineSim": 0.8484,
+      "meanCosineSim": 0.9155,
+      "stdCosineSim": 0.0195,
+      "p95CosineSim": 0.9437,
+      "p99CosineSim": 0.9546,
+      "maxCosineSim": 0.9604,
+      "closestImpostorPairAnon": {
+        "idxA": 4,
+        "idxB": 26,
+        "sim": 0.9604,
+        "dist": 0.2816
+      }
+    },
+    "heldOutOpenSetTestResults": {
+      "calibratedThresholdUsed": 0.96,
+      "unseenUnknownProbesCount": 6,
+      "correctlyRejectedUnknowns": 6,
+      "unknownPersonRejectionRatePercent": 100,
+      "openSetProbeFalseAcceptanceRatePercent": 0,
+      "pairwiseImpostorComparisonsCount": 168,
+      "pairwiseFalseAcceptsCount": 0,
+      "pairwiseFalseAcceptanceRatePercent": 0,
+      "probeDetailsAnon": [
+        {
+          "probeAnonId": "Unseen_Test_Subject_4",
+          "maxGallerySimilarity": 0.9579,
+          "closestGalleryAnonId": "Enrolled_Subject_16",
+          "decision": "REJECTED_UNKNOWN"
+        },
+        {
+          "probeAnonId": "Unseen_Test_Subject_26",
+          "maxGallerySimilarity": 0.9562,
+          "closestGalleryAnonId": "Enrolled_Subject_17",
+          "decision": "REJECTED_UNKNOWN"
+        },
+        {
+          "probeAnonId": "Unseen_Test_Subject_37",
+          "maxGallerySimilarity": 0.9562,
+          "closestGalleryAnonId": "Enrolled_Subject_31",
+          "decision": "REJECTED_UNKNOWN"
+        },
+        {
+          "probeAnonId": "Unseen_Test_Subject_27",
+          "maxGallerySimilarity": 0.936,
+          "closestGalleryAnonId": "Enrolled_Subject_19",
+          "decision": "REJECTED_UNKNOWN"
+        },
+        {
+          "probeAnonId": "Unseen_Test_Subject_14",
+          "maxGallerySimilarity": 0.9593,
+          "closestGalleryAnonId": "Enrolled_Subject_22",
+          "decision": "REJECTED_UNKNOWN"
+        },
+        {
+          "probeAnonId": "Unseen_Test_Subject_6",
+          "maxGallerySimilarity": 0.9425,
+          "closestGalleryAnonId": "Enrolled_Subject_33",
+          "decision": "REJECTED_UNKNOWN"
+        }
+      ]
+    },
+    "latencyMeasurements": {
+      "singleImageMeanMs": 591.52,
+      "singleImageMedianMs": 584,
+      "multiFace4StudentsTotalMs": 785.05,
+      "multiFacePerDetectedFaceMs": 196.26
+    }
+  },
+  "multiFaceAndPerturbationBenchmarks": {
+    "note": "Synthetic photometric/geometric perturbations and stitched multi-face composites evaluate detector/aligner mechanics; they are NOT substitutes for independent multi-day classroom photographs.",
+    "singleRegisteredStudentTest": {
+      "detectedFaces": 1,
+      "predictions": [
+        {
+          "box": {
+            "x": 130,
+            "y": 57,
+            "width": 73,
+            "height": 90
+          },
+          "score": 0.9399,
+          "accepted": true,
+          "predictedAnonId": "Student_35",
+          "similarity": 0.9986,
+          "groundTruthAnonId": "Student_35",
+          "correct": true
+        }
+      ]
+    },
+    "fourRegisteredStudentsCompositeTest": {
+      "expectedFaces": 4,
+      "detectedFaces": 4,
+      "latencyMs": 785.05,
+      "predictions": [
+        {
+          "box": {
+            "x": 115,
+            "y": 63,
+            "width": 50,
+            "height": 89
+          },
+          "detectionScore": 0.9823,
+          "predictedAnonId": "Student_35",
+          "similarity": 0.9751,
+          "decision": "MATCH"
+        },
+        {
+          "box": {
+            "x": 392,
+            "y": 296,
+            "width": 57,
+            "height": 94
+          },
+          "detectionScore": 0.6745,
+          "predictedAnonId": "Student_34",
+          "similarity": 0.9804,
+          "decision": "MATCH"
+        },
+        {
+          "box": {
+            "x": 399,
+            "y": 56,
+            "width": 61,
+            "height": 106
+          },
+          "detectionScore": 0.5246,
+          "predictedAnonId": "Student_24",
+          "similarity": 0.9785,
+          "decision": "MATCH"
+        },
+        {
+          "box": {
+            "x": 101,
+            "y": 298,
+            "width": 96,
+            "height": 76
+          },
+          "detectionScore": 0.4717,
+          "predictedAnonId": "Student_20",
+          "similarity": 0.9636,
+          "decision": "MATCH"
+        }
+      ]
+    },
+    "mixedRegisteredAndUnknownCompositeTest": {
+      "expectedRegistered": 2,
+      "expectedUnknown": 2,
+      "detectedFaces": 4,
+      "allDecisionsCorrect": true,
+      "predictions": [
+        {
+          "box": {
+            "x": 404,
+            "y": 308,
+            "width": 53,
+            "height": 94
+          },
+          "groundTruthRole": "Unseen_Unknown (Subject_26)",
+          "predictedAnonId": "Unknown",
+          "similarity": 0.9508,
+          "decision": "REJECT_UNKNOWN",
+          "correct": true
+        },
+        {
+          "box": {
+            "x": 105,
+            "y": 60,
+            "width": 51,
+            "height": 89
+          },
+          "groundTruthRole": "Enrolled (Subject_2)",
+          "predictedAnonId": "Student_2",
+          "similarity": 0.9666,
+          "decision": "ACCEPT_MATCH",
+          "correct": true
+        },
+        {
+          "box": {
+            "x": 388,
+            "y": 58,
+            "width": 54,
+            "height": 92
+          },
+          "groundTruthRole": "Unseen_Unknown (Subject_4)",
+          "predictedAnonId": "Unknown",
+          "similarity": 0.9463,
+          "decision": "REJECT_UNKNOWN",
+          "correct": true
+        },
+        {
+          "box": {
+            "x": 115,
+            "y": 294,
+            "width": 78,
+            "height": 74
+          },
+          "groundTruthRole": "Enrolled (Subject_13)",
+          "predictedAnonId": "Student_13",
+          "similarity": 0.9646,
+          "decision": "ACCEPT_MATCH",
+          "correct": true
+        }
+      ]
+    },
+    "noFaceImageTest": {
+      "detectedFaces": 0,
+      "passedZeroFalseDetections": true
+    },
+    "repeatedStudentAppearanceDeduplicationTest": {
+      "appearancesInFrame": 2,
+      "detectedFaces": 2,
+      "uniqueAttendanceRecordsCreated": 1,
+      "duplicatePrevented": true
+    },
+    "perturbationSensitivity10EnrolledSubjects": {
+      "Low_Lighting_Dimmed (alpha=0.55, beta=-20)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 10,
+        "falseReject": 0,
+        "wrongId": 0,
+        "avgSimilarity": 0.9947
+      },
+      "Bright_Overlit (alpha=1.25, beta=+25)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 9,
+        "falseReject": 1,
+        "wrongId": 0,
+        "avgSimilarity": 0.9849
+      },
+      "Head_Roll_Tilt (+12 deg rotation)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 10,
+        "falseReject": 0,
+        "wrongId": 0,
+        "avgSimilarity": 0.986
+      },
+      "Small_Face_Downscaled (96px width)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 8,
+        "falseReject": 2,
+        "wrongId": 0,
+        "avgSimilarity": 0.9684
+      },
+      "Partial_Lower_Face_Occlusion (32% chin/mouth masked)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 7,
+        "falseReject": 3,
+        "wrongId": 0,
+        "avgSimilarity": 0.9697
+      },
+      "Poor_Quality_Blurred (7x7 box blur)": {
+        "tested": 10,
+        "detected": 10,
+        "correctId": 9,
+        "falseReject": 1,
+        "wrongId": 0,
+        "avgSimilarity": 0.9735
+      }
+    }
+  }
+}

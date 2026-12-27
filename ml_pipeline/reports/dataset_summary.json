@@ -1,0 +1,84 @@
+{
+  "sourceFolderName": "My Gallery Images (OneDrive Shared Dataset)",
+  "inspectedAt": "2026-10-26T06:19:12.391Z",
+  "totalFiles": 40,
+  "imageFilesCount": 40,
+  "videoFilesCount": 0,
+  "unsupportedOrOtherFilesCount": 0,
+  "supportedFormatsPresent": [
+    "jpeg"
+  ],
+  "corruptedFilesCount": 0,
+  "uniqueIdentitiesCount": 40,
+  "cohortComposition": {
+    "regularEntryBatch2024Count": 36,
+    "lateralEntryBatch2025Count": 4,
+    "department": "Artificial Intelligence & Data Science (Branch Code 54, LBRCE College Code 76)"
+  },
+  "imagesPerIdentityStats": {
+    "min": 1,
+    "max": 1,
+    "mean": 1,
+    "classImbalanceNote": "Uniform across present identities (exactly 1 image per identity), which constitutes a strict Single-Sample-Per-Person (SSPP) enrollment gallery. Supervised multi-session closed-set train/test splitting per identity requires >= 2 independent photographs per student."
+  },
+  "resolutionDistribution": {
+    "371x247": 2,
+    "364x243": 1,
+    "390x260": 2,
+    "399x266": 1,
+    "354x236": 1,
+    "378x253": 2,
+    "364x242": 1,
+    "370x246": 2,
+    "376x251": 1,
+    "381x254": 2,
+    "375x250": 1,
+    "353x235": 1,
+    "716x924": 1,
+    "388x259": 1,
+    "363x242": 1,
+    "372x472": 1,
+    "391x260": 1,
+    "378x251": 1,
+    "716x940": 1,
+    "392x261": 1,
+    "386x257": 1,
+    "355x237": 1,
+    "359x239": 1,
+    "347x232": 1,
+    "390x261": 1,
+    "345x229": 1,
+    "361x240": 1,
+    "362x241": 2,
+    "366x245": 1,
+    "384x256": 1,
+    "696x464": 4
+  },
+  "fileSizeStatsBytes": {
+    "min": 20074,
+    "max": 495806,
+    "mean": 108682
+  },
+  "duplicateAndQualityAudit": {
+    "exactSha256DuplicatesCount": 0,
+    "perceptualNearDuplicatesCount": 0,
+    "nearDuplicateDetailsAnon": [],
+    "blurryFlaggedCount": 2,
+    "lowLightFlaggedCount": 0,
+    "overExposedFlaggedCount": 0,
+    "zeroFacesDetectedCount": 0,
+    "singleFaceDetectedCount": 40,
+    "multipleFacesDetectedCount": 0,
+    "laplacianVarianceRange": {
+      "min": 25.53,
+      "max": 876.82,
+      "mean": 340.44
+    }
+  },
+  "supervisedEvaluationSufficiency": {
+    "canEnrollGallery": true,
+    "canEvaluateOpenSetImpostorsAndUnknownRejection": true,
+    "canEvaluateGenuineCrossSessionVerification": false,
+    "explanation": "Each of the 40 student identities has exactly 1 studio/ID photograph. Thus, 780 real cross-identity impostor pairs and identity-disjoint unseen-unknown splits can be evaluated with zero data leakage, whereas genuine cross-session verification (FRR / closed-set Rank-1 accuracy on independent classroom photos) requires collecting at least 3-5 separate classroom/webcam images per student."
+  }
+}
