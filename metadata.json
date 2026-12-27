@@ -1,0 +1,6 @@
+{
+  "name": "Real-Time Multi-Face Recognition Attendance System",
+  "description": "Automated computer vision multi-face recognition attendance system with geofencing campus location verification for Lakireddy Bali Reddy College of Engineering (LBRCE).",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

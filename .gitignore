@@ -1,0 +1,20 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Biometric Raw Image Protection (Never publish raw/cropped student photographs)
+dataset_raw/
+dataset_processed/
+*.db
+*.db-journal
+*.sqlite
+.admin_setup_token
+backend/.admin_setup_token
+.password_recovery_token
+backend/.password_recovery_token
+
